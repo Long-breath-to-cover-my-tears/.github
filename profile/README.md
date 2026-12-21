@@ -6,12 +6,20 @@
 
 ## 游戏技术
 
-[awesome-gamedev](https://github.com/Long-breath-to-cover-my-tears/awesome-gamedev) · [bepuphysics2](https://github.com/Long-breath-to-cover-my-tears/bepuphysics2) · [camera-controls](https://github.com/Long-breath-to-cover-my-tears/camera-controls)
+[AboutDeveloperResources/awesome-gamedev](https://github.com/AboutDeveloperResources/awesome-gamedev) · [AboutGamePhysics/bepuphysics2](https://github.com/AboutGamePhysics/bepuphysics2) · [camera-controls](https://github.com/Long-breath-to-cover-my-tears/camera-controls)
 
 ## 网络与工程
 
-[Hazel-Networking](https://github.com/Long-breath-to-cover-my-tears/Hazel-Networking) · [DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp) · [server-references](https://github.com/Long-breath-to-cover-my-tears/server-references) · [rustdesk](https://github.com/Long-breath-to-cover-my-tears/rustdesk)
+[Hazel-Networking](https://github.com/Long-breath-to-cover-my-tears/Hazel-Networking) · [DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp) · [AboutDeveloperResources/server-references](https://github.com/AboutDeveloperResources/server-references) · [AboutToy/rustdesk](https://github.com/AboutToy/rustdesk)
 
 ## 相关方向
 
 [游戏引擎与跨引擎开发](https://github.com/AboutGame) · [游戏服务端与网络](https://github.com/AboutServer) · [C# 与 .NET](https://github.com/AbooutCSharp)
+
+## 相关项目
+
+[AboutDeveloperResources/awesome](https://github.com/AboutDeveloperResources/awesome) · [AboutDeveloperResources/awesome-gamedev](https://github.com/AboutDeveloperResources/awesome-gamedev) · [AboutDeveloperResources/server-references](https://github.com/AboutDeveloperResources/server-references)
+
+## 相关专题
+
+[开发资源与技术索引](https://github.com/AboutDeveloperResources) · [桌面软件与实用工具](https://github.com/AboutToy) · [跨引擎物理](https://github.com/AboutGamePhysics)
