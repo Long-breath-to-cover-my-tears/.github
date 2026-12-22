@@ -10,7 +10,7 @@
 
 ## 网络与工程
 
-[Hazel-Networking](https://github.com/Long-breath-to-cover-my-tears/Hazel-Networking) · [DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp) · [AboutDeveloperResources/server-references](https://github.com/AboutDeveloperResources/server-references) · [AboutToy/rustdesk](https://github.com/AboutToy/rustdesk)
+[AboutNetworking/Hazel-Networking](https://github.com/AboutNetworking/Hazel-Networking) · [DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp) · [AboutDeveloperResources/server-references](https://github.com/AboutDeveloperResources/server-references) · [AboutToy/rustdesk](https://github.com/AboutToy/rustdesk)
 
 ## 相关方向
 
@@ -23,3 +23,7 @@
 ## 相关专题
 
 [开发资源与技术索引](https://github.com/AboutDeveloperResources) · [桌面软件与实用工具](https://github.com/AboutToy) · [跨引擎物理](https://github.com/AboutGamePhysics)
+
+## 网络通信专题
+
+[通用网络协议与通信框架](https://github.com/AboutNetworking)
