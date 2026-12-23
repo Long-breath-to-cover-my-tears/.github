@@ -1,4 +1,4 @@
-# 技术实践与个人收藏
+# 技术实践与源码收藏
 
 路漫漫其修远兮，吾将上下而求索。按游戏开发、网络和工程实践浏览收藏。
 
@@ -14,7 +14,7 @@
 
 ## 相关方向
 
-[游戏引擎与跨引擎开发](https://github.com/AboutGame) · [游戏服务端与网络](https://github.com/AboutServer) · [C# 与 .NET](https://github.com/AbooutCSharp)
+[游戏引擎与跨引擎开发](https://github.com/AboutGame) · [服务端框架与后端组件](https://github.com/AboutServer) · [C# 与 .NET](https://github.com/AbooutCSharp)
 
 ## 相关项目
 
@@ -22,7 +22,7 @@
 
 ## 相关专题
 
-[开发资源与技术索引](https://github.com/AboutDeveloperResources) · [桌面软件与实用工具](https://github.com/AboutToy) · [跨引擎物理](https://github.com/AboutGamePhysics)
+[开发资源与技术索引](https://github.com/AboutDeveloperResources) · [桌面与实用工具](https://github.com/AboutToy) · [跨引擎物理](https://github.com/AboutGamePhysics)
 
 ## 网络通信专题
 
