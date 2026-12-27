@@ -12,6 +12,8 @@
 
 [AboutNetworking/Hazel-Networking](https://github.com/AboutNetworking/Hazel-Networking) · [DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp) · [AboutDeveloperResources/server-references](https://github.com/AboutDeveloperResources/server-references) · [AboutToy/rustdesk](https://github.com/AboutToy/rustdesk)
 
+[AboutUnityAndroid/FreeControl](https://github.com/AboutUnityAndroid/FreeControl/tree/main) · 基于 scrcpy 的 Android 投屏与控制工具，[旧版 C# 源码](https://github.com/AboutUnityAndroid/FreeControl/tree/master) 仍可查阅。
+
 ## 相关方向
 
 [游戏引擎与跨引擎开发](https://github.com/AboutGame) · [服务端框架与后端组件](https://github.com/AboutServer) · [C# 与 .NET](https://github.com/AbooutCSharp)
